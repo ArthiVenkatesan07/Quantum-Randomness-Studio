@@ -1,0 +1,6 @@
+streamlit
+pandas
+qiskit==1.4.5
+qiskit-aer==0.16.1
+matplotlib
+pylatexenc
